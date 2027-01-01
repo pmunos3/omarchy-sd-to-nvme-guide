@@ -1,5 +1,7 @@
 # Case study: a migration candidate whose source disk was corrupt
 
+*Published by [Omega23Gamma](https://www.omega23gamma.net/) · part of the [Omarchy SD-to-NVMe Migration Guide](README.md) · CC BY 4.0*
+
 An anonymized real-world review of the [main guide](guide.md) applied to a
 specific machine. The review was performed on 2026-09-20 by an AI assistant
 session (HELIX) against a live Omarchy installation running from an SD card
@@ -160,3 +162,6 @@ below remain historical, not revalidated on the review date.
     https://github.com/omacom/omarchy/blob/6392e3c75e47d96179e6b87ed1c5b25667cac6cf/manual/47-system-snapshots.md
 [^review2]: GNU tar manual, live-data cautions:
     https://www.gnu.org/software/tar/manual/html_node/Live-untrusted-data.html
+---
+
+*Published by [Omega23Gamma](https://www.omega23gamma.net/) · [Twitch](https://www.twitch.tv/omega23gamma) · [CC BY 4.0](LICENSE)*

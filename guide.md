@@ -3,7 +3,9 @@
 A beginner-friendly migration guide.
 
 > [!NOTE]
-> Independent guide — not affiliated with the Omarchy project. See
+> Independent guide — not affiliated with the Omarchy project. Published by
+> [Omega23Gamma](https://www.omega23gamma.net/) ·
+> [Twitch](https://www.twitch.tv/omega23gamma). See
 > [README](README.md) and [LICENSE](LICENSE).
 
 ## Query and scope
@@ -227,3 +229,6 @@ All Omarchy manual citations are pinned to commit `6392e3c75e47d96179e6b87ed1c5b
 [^7]: Omarchy official manual, **System snapshots**, repository source pinned to the `quattro` branch commit above. Explains Limine integration and that snapshot restoration does not restore `/home`. https://github.com/omacom/omarchy/blob/6392e3c75e47d96179e6b87ed1c5b25667cac6cf/manual/47-system-snapshots.md — accessed via raw GitHub content on 2026-09-19; URL re-pinned 2026-12-31.
 
 [^8]: Clonezilla, **Clonezilla Live on USB flash drive or USB hard drive**. Official USB-creation methods, including GNU/Linux Etcher and UEFI options. https://clonezilla.org/liveusb.php — accessed 2026-09-19.
+---
+
+*Published by [Omega23Gamma](https://www.omega23gamma.net/) · [Twitch](https://www.twitch.tv/omega23gamma) · [CC BY 4.0](LICENSE)*
