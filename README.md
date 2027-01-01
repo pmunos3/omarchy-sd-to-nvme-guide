@@ -16,6 +16,7 @@ using Clonezilla Live, written for a general x86-64 audience.
 |---|---|
 | [`guide.md`](guide.md) | The main procedure: whole-disk Clonezilla migration from SD card to NVMe, with safety checkpoints, verification steps, and a troubleshooting table. |
 | [`case-study.md`](case-study.md) | An anonymized real-world review of a migration candidate whose source disk had active Btrfs corruption. Shows why the "check your source health first" stop-conditions matter, and how a recovery-first plan differs from routine cloning. |
+| [`CHANGELOG.md`](CHANGELOG.md) | Version history of the guide; current version v1.0.0. |
 | [`LICENSE`](LICENSE) | Creative Commons Attribution 4.0 International (CC-BY-4.0). |
 
 ## Provenance and honesty statements
